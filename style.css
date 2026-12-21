@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 0; padding: 12px; text-align: center; background: #111; color: #fff; }
+.cam { position: relative; width: 100%; max-width: 480px; margin: 0 auto; }
+video { width: 100%; border-radius: 12px; }
+.box { position: absolute; top: 37%; left: 10%; width: 80%; height: 26%; border: 3px solid #0f0; border-radius: 8px; pointer-events: none; }
+button, input { font-size: 18px; padding: 12px; margin: 8px 4px; border-radius: 8px; border: 0; }
+button { background: #2563eb; color: #fff; }
+.result { font-size: 26px; font-weight: bold; padding: 20px; margin: 12px auto; max-width: 480px; border-radius: 12px; background: #333; }
+.result.ok { background: #16a34a; }
+.result.ko { background: #dc2626; }
+small { color: #aaa; }

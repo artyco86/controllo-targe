@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controllo targhe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <h1>Controllo targhe</h1>
+  <div class="cam">
+    <video id="video" autoplay playsinline muted></video>
+    <div class="box"></div>
+  </div>
+  <button id="scan">📷 Leggi targa</button>
+  <input id="manual" placeholder="Oppure digita la targa" autocapitalize="characters">
+  <button id="check">Verifica</button>
+  <div id="result" class="result">In attesa…</div>
+  <small id="status"></small>
+  <canvas id="canvas" hidden></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
